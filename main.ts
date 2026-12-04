@@ -16,7 +16,8 @@ if (
   ENTRY.trim().length === 0 ||
   entryLen > CHAR_LIMIT ||
   ENTRY.includes("\n") ||
-  wordCount > WORD_TARGET + 2
+  wordCount > WORD_TARGET + 2 ||
+  ENTRY !== ENTRY.trim()
 ) {
   console.error(
     `Invalid entry: ${entryLen} chars (limit ${CHAR_LIMIT}), ${wordCount} words (target ~${WORD_TARGET}), must be a non-blank single line within the limits.`,
